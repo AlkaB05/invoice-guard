@@ -1,0 +1,158 @@
+receipt_id,po_id,item,qty
+G10001,PO1101,Packing carton large,72
+G10002,PO1102,Steel sheet 3mm,69
+G10003,PO1103,Hydraulic oil 68,44
+G10004,PO1104,Steel sheet 2mm,33
+G10005,PO1104,Copper wire 2.5 sqmm,80
+G10006,PO1104,Packing carton small,24
+G10007,PO1105,Packing carton large,25
+G10008,PO1105,Hydraulic oil 68,23
+G10009,PO1105,Welding rod 3.15mm,59
+G10010,PO1106,Copper wire 4 sqmm,42
+G10011,PO1106,Packing carton large,26
+G10012,PO1106,Packing carton small,31
+G10013,PO1107,Packing carton small,66
+G10014,PO1107,Bearing 6205,37
+G10015,PO1108,Steel sheet 2mm,76
+G10016,PO1109,Copper wire 4 sqmm,54
+G10017,PO1109,Packing carton small,10
+G10018,PO1109,Bearing 6205,20
+G10019,PO1110,Packing carton small,76
+G10020,PO1111,Copper wire 2.5 sqmm,68
+G10021,PO1111,Safety gloves nitrile,13
+G10022,PO1112,Safety gloves nitrile,30
+G10023,PO1112,Hydraulic oil 68,60
+G10024,PO1113,Welding rod 3.15mm,19
+G10025,PO1113,Packing carton large,31
+G10026,PO1113,Steel sheet 3mm,66
+G10027,PO1113,Bearing 6205,50
+G10028,PO1114,Safety gloves nitrile,16
+G10029,PO1114,Packing carton large,65
+G10030,PO1114,Welding rod 3.15mm,66
+G10031,PO1114,Hex bolt M12,31
+G10032,PO1115,Hex bolt M12,27
+G10033,PO1115,Safety gloves nitrile,70
+G10034,PO1116,Copper wire 4 sqmm,35
+G10035,PO1116,Hydraulic oil 68,31
+G10036,PO1116,Bearing 6205,39
+G10037,PO1116,Packing carton large,55
+G10038,PO1117,Hex bolt M12,18
+G10039,PO1117,Steel sheet 2mm,46
+G10040,PO1117,Packing carton large,11
+G10041,PO1117,Steel sheet 3mm,78
+G10042,PO1118,Safety gloves nitrile,13
+G10043,PO1118,Bearing 6204,45
+G10044,PO1119,Steel sheet 2mm,22
+G10045,PO1120,Copper wire 2.5 sqmm,31
+G10046,PO1120,Bearing 6205,65
+G10047,PO1120,Welding rod 3.15mm,41
+G10048,PO1121,Packing carton large,24
+G10049,PO1121,Bearing 6205,71
+G10050,PO1121,Steel sheet 3mm,33
+G10051,PO1122,Steel sheet 3mm,31
+G10052,PO1122,Bearing 6205,65
+G10053,PO1122,Hydraulic oil 68,65
+G10054,PO1123,Bearing 6204,46
+G10055,PO1123,Welding rod 3.15mm,11
+G10056,PO1124,Steel sheet 3mm,28
+G10057,PO1124,Bearing 6205,33
+G10058,PO1125,Steel sheet 2mm,18
+G10059,PO1125,Bearing 6205,45
+G10060,PO1125,Safety gloves nitrile,13
+G10061,PO1125,Hex bolt M12,26
+G10062,PO1126,Copper wire 2.5 sqmm,34
+G10063,PO1126,Safety gloves nitrile,78
+G10064,PO1126,Hydraulic oil 68,41
+G10065,PO1127,Packing carton large,20
+G10066,PO1127,Hex bolt M12,68
+G10067,PO1127,Bearing 6204,21
+G10068,PO1127,Copper wire 4 sqmm,68
+G10069,PO1128,Copper wire 4 sqmm,65
+G10070,PO1128,Packing carton large,66
+G10071,PO1128,Packing carton small,44
+G10072,PO1129,Hex bolt M12,79
+G10073,PO1129,Bearing 6204,54
+G10074,PO1129,Packing carton small,58
+G10075,PO1130,Copper wire 2.5 sqmm,55
+G10076,PO1130,Hydraulic oil 68,26
+G10077,PO1131,Steel sheet 2mm,48
+G10078,PO1131,Bearing 6204,66
+G10079,PO1131,Hydraulic oil 68,74
+G10080,PO1132,Packing carton large,70
+G10081,PO1133,Steel sheet 2mm,30
+G10082,PO1133,Bearing 6205,65
+G10083,PO1134,Welding rod 3.15mm,57
+G10084,PO1134,Safety gloves nitrile,11
+G10085,PO1134,Copper wire 4 sqmm,13
+G10086,PO1134,Copper wire 2.5 sqmm,43
+G10087,PO1135,Bearing 6204,39
+G10088,PO1135,Hydraulic oil 68,12
+G10089,PO1135,Steel sheet 2mm,34
+G10090,PO1135,Packing carton large,12
+G10091,PO1136,Steel sheet 2mm,78
+G10092,PO1137,Hydraulic oil 68,12
+G10093,PO1138,Hex bolt M12,27
+G10094,PO1138,Steel sheet 3mm,59
+G10095,PO1138,Copper wire 4 sqmm,57
+G10096,PO1139,Safety gloves nitrile,37
+G10097,PO1139,Welding rod 3.15mm,13
+G10098,PO1139,Copper wire 4 sqmm,51
+G10099,PO1139,Copper wire 2.5 sqmm,63
+G10100,PO1140,Bearing 6205,28
+G10101,PO1140,Steel sheet 2mm,60
+G10102,PO1140,Copper wire 2.5 sqmm,73
+G10103,PO1140,Steel sheet 3mm,33
+G10104,PO1141,Bearing 6204,56
+G10105,PO1141,Packing carton large,78
+G10106,PO1141,Hex bolt M12,75
+G10107,PO1142,Packing carton small,46
+G10108,PO1142,Safety gloves nitrile,15
+G10109,PO1142,Steel sheet 3mm,10
+G10110,PO1143,Copper wire 4 sqmm,19
+G10111,PO1143,Safety gloves nitrile,52
+G10112,PO1143,Welding rod 3.15mm,41
+G10113,PO1143,Bearing 6204,22
+G10114,PO1144,Welding rod 3.15mm,45
+G10115,PO1144,Packing carton large,67
+G10116,PO1144,Packing carton small,54
+G10117,PO1144,Hex bolt M12,75
+G10118,PO1145,Copper wire 4 sqmm,25
+G10119,PO1145,Steel sheet 2mm,24
+G10120,PO1145,Packing carton small,61
+G10121,PO1146,Hydraulic oil 68,80
+G10122,PO1146,Bearing 6205,33
+G10123,PO1146,Hex bolt M12,18
+G10124,PO1147,Hydraulic oil 68,76
+G10125,PO1147,Hex bolt M12,42
+G10126,PO1148,Steel sheet 3mm,29
+G10127,PO1148,Copper wire 2.5 sqmm,67
+G10128,PO1149,Hex bolt M12,10
+G10129,PO1150,Hex bolt M12,17
+G10130,PO1150,Hydraulic oil 68,40
+G10131,PO1150,Copper wire 2.5 sqmm,57
+G10132,PO1151,Steel sheet 3mm,19
+G10133,PO1151,Safety gloves nitrile,30
+G10134,PO1151,Packing carton small,17
+G10135,PO1151,Bearing 6204,42
+G10136,PO1152,Hydraulic oil 68,20
+G10137,PO1152,Safety gloves nitrile,80
+G10138,PO1152,Copper wire 2.5 sqmm,68
+G10139,PO1152,Bearing 6205,36
+G10140,PO1153,Steel sheet 3mm,60
+G10141,PO1153,Safety gloves nitrile,11
+G10142,PO1153,Packing carton large,58
+G10143,PO1154,Copper wire 4 sqmm,48
+G10144,PO1154,Steel sheet 3mm,11
+G10145,PO1154,Welding rod 3.15mm,34
+G10146,PO1154,Packing carton large,58
+G10147,PO1155,Safety gloves nitrile,70
+G10148,PO1155,Steel sheet 2mm,49
+G10149,PO1155,Steel sheet 3mm,34
+G10150,PO1156,Packing carton large,57
+G10151,PO1157,Welding rod 3.15mm,45
+G10152,PO1158,Bearing 6204,17
+G10153,PO1158,Bearing 6205,53
+G10154,PO1158,Hex bolt M12,58
+G10155,PO1159,Steel sheet 3mm,49
+G10156,PO1160,Bearing 6204,21
+G10157,PO1160,Hex bolt M12,58

@@ -1,0 +1,158 @@
+po_id,vendor_id,item,qty,price
+PO1101,V3,Packing carton large,72,32.00
+PO1102,V1,Steel sheet 3mm,69,7900.00
+PO1103,V2,Hydraulic oil 68,44,2150.00
+PO1104,V3,Steel sheet 2mm,33,5400.00
+PO1104,V3,Copper wire 2.5 sqmm,80,780.00
+PO1104,V3,Packing carton small,24,18.00
+PO1105,V1,Packing carton large,25,32.00
+PO1105,V1,Hydraulic oil 68,23,2150.00
+PO1105,V1,Welding rod 3.15mm,59,310.00
+PO1106,V2,Copper wire 4 sqmm,42,1190.00
+PO1106,V2,Packing carton large,26,32.00
+PO1106,V2,Packing carton small,31,18.00
+PO1107,V2,Packing carton small,66,18.00
+PO1107,V2,Bearing 6205,37,170.00
+PO1108,V1,Steel sheet 2mm,76,5400.00
+PO1109,V3,Copper wire 4 sqmm,54,1190.00
+PO1109,V3,Packing carton small,10,18.00
+PO1109,V3,Bearing 6205,20,170.00
+PO1110,V1,Packing carton small,76,18.00
+PO1111,V5,Copper wire 2.5 sqmm,68,780.00
+PO1111,V5,Safety gloves nitrile,13,95.00
+PO1112,V1,Safety gloves nitrile,30,95.00
+PO1112,V1,Hydraulic oil 68,60,2150.00
+PO1113,V1,Welding rod 3.15mm,19,310.00
+PO1113,V1,Packing carton large,31,32.00
+PO1113,V1,Steel sheet 3mm,66,7900.00
+PO1113,V1,Bearing 6205,50,170.00
+PO1114,V3,Safety gloves nitrile,16,95.00
+PO1114,V3,Packing carton large,65,32.00
+PO1114,V3,Welding rod 3.15mm,66,310.00
+PO1114,V3,Hex bolt M12,31,14.00
+PO1115,V2,Hex bolt M12,27,14.00
+PO1115,V2,Safety gloves nitrile,70,95.00
+PO1116,V5,Copper wire 4 sqmm,35,1190.00
+PO1116,V5,Hydraulic oil 68,31,2150.00
+PO1116,V5,Bearing 6205,39,170.00
+PO1116,V5,Packing carton large,55,32.00
+PO1117,V1,Hex bolt M12,18,14.00
+PO1117,V1,Steel sheet 2mm,46,5400.00
+PO1117,V1,Packing carton large,11,32.00
+PO1117,V1,Steel sheet 3mm,78,7900.00
+PO1118,V5,Safety gloves nitrile,13,95.00
+PO1118,V5,Bearing 6204,45,145.00
+PO1119,V5,Steel sheet 2mm,22,5400.00
+PO1120,V5,Copper wire 2.5 sqmm,31,780.00
+PO1120,V5,Bearing 6205,65,170.00
+PO1120,V5,Welding rod 3.15mm,41,310.00
+PO1121,V2,Packing carton large,24,32.00
+PO1121,V2,Bearing 6205,71,170.00
+PO1121,V2,Steel sheet 3mm,33,7900.00
+PO1122,V4,Steel sheet 3mm,31,7900.00
+PO1122,V4,Bearing 6205,65,170.00
+PO1122,V4,Hydraulic oil 68,65,2150.00
+PO1123,V3,Bearing 6204,46,145.00
+PO1123,V3,Welding rod 3.15mm,11,310.00
+PO1124,V3,Steel sheet 3mm,28,7900.00
+PO1124,V3,Bearing 6205,33,170.00
+PO1125,V1,Steel sheet 2mm,18,5400.00
+PO1125,V1,Bearing 6205,45,170.00
+PO1125,V1,Safety gloves nitrile,13,95.00
+PO1125,V1,Hex bolt M12,26,14.00
+PO1126,V1,Copper wire 2.5 sqmm,34,780.00
+PO1126,V1,Safety gloves nitrile,78,95.00
+PO1126,V1,Hydraulic oil 68,41,2150.00
+PO1127,V5,Packing carton large,20,32.00
+PO1127,V5,Hex bolt M12,68,14.00
+PO1127,V5,Bearing 6204,21,145.00
+PO1127,V5,Copper wire 4 sqmm,68,1190.00
+PO1128,V1,Copper wire 4 sqmm,65,1190.00
+PO1128,V1,Packing carton large,66,32.00
+PO1128,V1,Packing carton small,44,18.00
+PO1129,V3,Hex bolt M12,79,14.00
+PO1129,V3,Bearing 6204,54,145.00
+PO1129,V3,Packing carton small,58,18.00
+PO1130,V3,Copper wire 2.5 sqmm,55,780.00
+PO1130,V3,Hydraulic oil 68,26,2150.00
+PO1131,V3,Steel sheet 2mm,48,5400.00
+PO1131,V3,Bearing 6204,66,145.00
+PO1131,V3,Hydraulic oil 68,74,2150.00
+PO1132,V1,Packing carton large,70,32.00
+PO1133,V3,Steel sheet 2mm,30,5400.00
+PO1133,V3,Bearing 6205,65,170.00
+PO1134,V3,Welding rod 3.15mm,57,310.00
+PO1134,V3,Safety gloves nitrile,11,95.00
+PO1134,V3,Copper wire 4 sqmm,13,1190.00
+PO1134,V3,Copper wire 2.5 sqmm,43,780.00
+PO1135,V3,Bearing 6204,39,145.00
+PO1135,V3,Hydraulic oil 68,12,2150.00
+PO1135,V3,Steel sheet 2mm,34,5400.00
+PO1135,V3,Packing carton large,12,32.00
+PO1136,V2,Steel sheet 2mm,78,5400.00
+PO1137,V1,Hydraulic oil 68,12,2150.00
+PO1138,V4,Hex bolt M12,27,14.00
+PO1138,V4,Steel sheet 3mm,59,7900.00
+PO1138,V4,Copper wire 4 sqmm,57,1190.00
+PO1139,V5,Safety gloves nitrile,37,95.00
+PO1139,V5,Welding rod 3.15mm,13,310.00
+PO1139,V5,Copper wire 4 sqmm,51,1190.00
+PO1139,V5,Copper wire 2.5 sqmm,63,780.00
+PO1140,V1,Bearing 6205,28,170.00
+PO1140,V1,Steel sheet 2mm,60,5400.00
+PO1140,V1,Copper wire 2.5 sqmm,73,780.00
+PO1140,V1,Steel sheet 3mm,33,7900.00
+PO1141,V2,Bearing 6204,56,145.00
+PO1141,V2,Packing carton large,78,32.00
+PO1141,V2,Hex bolt M12,75,14.00
+PO1142,V1,Packing carton small,46,18.00
+PO1142,V1,Safety gloves nitrile,15,95.00
+PO1142,V1,Steel sheet 3mm,10,7900.00
+PO1143,V5,Copper wire 4 sqmm,19,1190.00
+PO1143,V5,Safety gloves nitrile,52,95.00
+PO1143,V5,Welding rod 3.15mm,41,310.00
+PO1143,V5,Bearing 6204,22,145.00
+PO1144,V3,Welding rod 3.15mm,45,310.00
+PO1144,V3,Packing carton large,67,32.00
+PO1144,V3,Packing carton small,54,18.00
+PO1144,V3,Hex bolt M12,75,14.00
+PO1145,V1,Copper wire 4 sqmm,25,1190.00
+PO1145,V1,Steel sheet 2mm,24,5400.00
+PO1145,V1,Packing carton small,61,18.00
+PO1146,V4,Hydraulic oil 68,80,2150.00
+PO1146,V4,Bearing 6205,33,170.00
+PO1146,V4,Hex bolt M12,18,14.00
+PO1147,V1,Hydraulic oil 68,76,2150.00
+PO1147,V1,Hex bolt M12,42,14.00
+PO1148,V2,Steel sheet 3mm,29,7900.00
+PO1148,V2,Copper wire 2.5 sqmm,67,780.00
+PO1149,V4,Hex bolt M12,10,14.00
+PO1150,V2,Hex bolt M12,17,14.00
+PO1150,V2,Hydraulic oil 68,40,2150.00
+PO1150,V2,Copper wire 2.5 sqmm,57,780.00
+PO1151,V5,Steel sheet 3mm,19,7900.00
+PO1151,V5,Safety gloves nitrile,30,95.00
+PO1151,V5,Packing carton small,17,18.00
+PO1151,V5,Bearing 6204,42,145.00
+PO1152,V1,Hydraulic oil 68,20,2150.00
+PO1152,V1,Safety gloves nitrile,80,95.00
+PO1152,V1,Copper wire 2.5 sqmm,68,780.00
+PO1152,V1,Bearing 6205,36,170.00
+PO1153,V5,Steel sheet 3mm,60,7900.00
+PO1153,V5,Safety gloves nitrile,11,95.00
+PO1153,V5,Packing carton large,58,32.00
+PO1154,V5,Copper wire 4 sqmm,48,1190.00
+PO1154,V5,Steel sheet 3mm,11,7900.00
+PO1154,V5,Welding rod 3.15mm,34,310.00
+PO1154,V5,Packing carton large,58,32.00
+PO1155,V1,Safety gloves nitrile,70,95.00
+PO1155,V1,Steel sheet 2mm,49,5400.00
+PO1155,V1,Steel sheet 3mm,34,7900.00
+PO1156,V2,Packing carton large,57,32.00
+PO1157,V4,Welding rod 3.15mm,45,310.00
+PO1158,V3,Bearing 6204,17,145.00
+PO1158,V3,Bearing 6205,53,170.00
+PO1158,V3,Hex bolt M12,58,14.00
+PO1159,V5,Steel sheet 3mm,49,7900.00
+PO1160,V1,Bearing 6204,21,145.00
+PO1160,V1,Hex bolt M12,58,14.00

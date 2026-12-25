@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Invoice Guard</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.5 system-ui,sans-serif;color:#1c2430;background:#f6f7f9;margin:0}
+header{background:#fff;border-bottom:1px solid #dfe3e8;padding:14px 24px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+h1{font-size:19px;margin:0}h2{font-size:18px;margin:0}h3{font-size:14px;margin:22px 0 6px}
+main{display:grid;grid-template-columns:minmax(360px,5fr) 6fr;gap:20px;padding:20px 24px;align-items:start}
+section{background:#fff;border:1px solid #dfe3e8;border-radius:8px}#list{max-height:calc(100vh - 110px);overflow:auto}
+#detail{padding:20px}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #e9ecf0;vertical-align:top}
+th{font-size:13px;color:#55606e;font-weight:600}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#list tbody tr{cursor:pointer}#list tbody tr:hover,#list tr.on{background:#eef3fa}small{color:#55606e}
+.HOLD{color:#a3201d}.REVIEW{color:#5b3fa0}.DISPUTE{color:#8a5300}.PAY,.APPROVED{color:#1a6b3c}.d{font-weight:600}
+button,select,input{font:inherit;padding:6px 10px;border:1px solid #b9c1cb;border-radius:6px;background:#fff;color:inherit}
+button{cursor:pointer;background:#1f4f8f;border-color:#1f4f8f;color:#fff}button.plain{background:#fff;color:#1f4f8f}
+:focus-visible{outline:3px solid #8db4e8;outline-offset:1px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+#message{color:#a3201d;min-height:22px;margin-top:8px}pre{white-space:pre-wrap;font:inherit;background:#f6f7f9;padding:12px;border-radius:6px;margin:6px 0}
+@media(max-width:860px){main{grid-template-columns:1fr;padding:12px}#list{max-height:45vh}}
+</style>
+<header><h1>Invoice Guard</h1><span id="summary"></span>
+<label style="margin-left:auto">Your name <input id="person" size="14" autocomplete="name"></label></header>
+<main>
+<section id="list"><table><thead><tr><th>Invoice<th>Vendor<th>Decision<th class="n">Withheld</tr></thead><tbody></tbody></table></section>
+<section id="detail"><p>Choose an invoice to see why it was stopped.</p></section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const rupees = p => "₹" + (p / 100).toLocaleString("en-IN", {minimumFractionDigits: 2});
+let current = null;
+
+// Vendor text always goes in as text, never as HTML.
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+async function call(path, body) {
+  const reply = await fetch("/api/invoices" + path, body && {
+    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const data = await reply.json();
+  if (!reply.ok) throw Error(typeof data.detail === "string" ? data.detail : "Enter your name first");
+  return data;
+}
+async function attempt(action) {
+  try { $("#message").textContent = ""; await action(); }
+  catch (error) { $("#message").textContent = error.message; }
+}
+const table = (heads, rows) => el("table", {}, el("tr", {}, ...heads.map(h => el("th", {textContent: h}))),
+  ...rows.map(r => el("tr", {}, ...r.map(c => el("td", {}, c ?? "")))));
+
+async function refresh(id) {
+  const rows = await call("");
+  const sum = key => rows.reduce((t, r) => t + r[key], 0);
+  $("#summary").textContent = `${rows.length} invoices, ${rupees(sum("withheld"))} withheld of ${rupees(sum("total"))}`;
+  $("#list tbody").replaceChildren(...rows.map(r => {
+    const open = el("tr", {tabIndex: 0, className: r.invoice_id === id ? "on" : ""},
+      el("td", {}, r.invoice_no, el("br"), el("small", {textContent: r.invoice_id})), el("td", {textContent: r.vendor}),
+      el("td", {className: "d " + r.decision, textContent: r.decision}), el("td", {className: "n", textContent: rupees(r.withheld)}));
+    open.onclick = () => refresh(r.invoice_id);
+    open.onkeydown = e => { if (e.key === "Enter") refresh(r.invoice_id); };
+    return open;
+  }));
+  if (id) show(await call("/" + id));
+}
+function show(inv) {
+  current = inv;
+  const lines = inv.lines.map(l => {
+    let match = l.po_item ? `${l.po_item} (${l.how})` : "Not on this PO";
+    if (["unsure", "none"].includes(l.how)) {
+      const pick = el("select", {ariaLabel: "PO item for " + l.item}, el("option", {textContent: "Not on this PO", value: "", selected: l.how === "none"}), ...inv.order.map(o => el("option", {textContent: o, selected: o === l.suggestion})));
+      const ok = el("button", {className: "plain", textContent: "Confirm"});
+      ok.onclick = () => attempt(async () => {
+        if (!pick.value) throw Error("Choose the PO item first");
+        await call(`/${inv.invoice_id}/lines/${l.line_no}/confirm`, {person: $("#person").value, po_item: pick.value});
+        await refresh(inv.invoice_id);
+      });
+      match = el("span", {className: "row", style: "margin:0"}, pick, ok);
+    }
+    return [l.item, l.qty, rupees(l.price), match];
+  });
+  const parts = [el("h2", {}, inv.invoice_no + " ", el("span", {className: "d " + inv.decision, textContent: inv.decision})),
+    el("div", {textContent: `${inv.vendor}, ${inv.date}, ${inv.po_id || "no PO"}. Billed ${rupees(inv.total)}, withheld ${rupees(inv.withheld)}.`})];
+  if (inv.findings.length) parts.push(el("h3", {textContent: "Findings"}),
+    table(["Rule", "Detail", "Amount"], inv.findings.map(f => [f.rule, f.detail, rupees(f.amount)])));
+  parts.push(el("h3", {textContent: "Lines"}), table(["Vendor's wording", "Qty", "Price", "PO item"], lines));
+  if (!["PAY", "APPROVED"].includes(inv.decision)) {
+    const approve = el("button", {textContent: "Approve full payment"}), ask = el("button", {className: "plain", textContent: "Investigate"});
+    approve.onclick = () => attempt(async () => {
+      await call(`/${inv.invoice_id}/approve`, {person: $("#person").value, fingerprint: inv.fingerprint});
+      await refresh(inv.invoice_id);
+    });
+    ask.onclick = () => attempt(async () => {
+      ask.disabled = true;
+      try {
+        const a = await call(`/${inv.invoice_id}/investigate`, {});
+        $("#answer").replaceChildren(el("h3", {textContent: "Suggested action: " + a.action.replaceAll("_", " ")}), el("div", {textContent: a.cause}),
+          el("small", {textContent: "Evidence: " + a.evidence.join(", ")}), el("pre", {textContent: `Subject: ${a.subject}\n\n${a.body}`}));
+      } finally { ask.disabled = false; }
+    });
+    parts.push(el("div", {className: "row"}, approve, ask,
+      el("small", {textContent: `${inv.approvers.length} of ${inv.approvals_needed} approvals`})));
+  }
+  parts.push(el("div", {id: "message", role: "alert"}), el("div", {id: "answer"}));
+  if (inv.log.length) parts.push(el("h3", {textContent: "Log"}), table(["When (UTC)", "Who", "What"],
+    inv.log.map(l => [l.at, l.person, l.action === "approve" ? "approved" : "confirmed " + l.detail])));
+  $("#detail").replaceChildren(...parts);
+}
+refresh();
+</script>
+</html>
